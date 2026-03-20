@@ -13,8 +13,8 @@
 //                composited back onto the webcam frame with glReadPixels
 //
 // Shapes (press 1–4 or click):
-//   1  Cube          2  Sphere
-//   3  Icosahedron   4  Octahedron
+//   1  Eiffel Tower   2  DNA Helix
+//   3  Icosahedron    4  UFO
 //
 // Controls:
 //   1–4      select shape
@@ -30,14 +30,23 @@ struct Line3D {
 };
 
 // ── Shape selector ────────────────────────────────────────────────────────────
+//  Enum values intentionally kept at 0–3 so existing key/button index logic
+//  (key - '1', static_cast<int>(shape)) works without modification.
 enum class Shape { CUBE = 0, SPHERE, ICOSAHEDRON, OCTAHEDRON };
+//                 ^^^^ maps to Eiffel Tower        ^^^^^^^^ maps to UFO
 
 // ── Wireframe geometry builders ───────────────────────────────────────────────
-std::vector<Line3D> buildCube       (float cx, float cy, float size   = 2.5f);
-std::vector<Line3D> buildSphere     (float cx, float cy, float radius = 1.5f,
-                                     int stacks = 6, int slices = 10);
+// Eiffel Tower — leaning lattice frame with tiered cross-bracing
+std::vector<Line3D> buildEiffelTower(float cx, float cy);
+
+// DNA Double Helix — two counter-phase helices connected by rungs
+std::vector<Line3D> buildDNA        (float cx, float cy);
+
+// Icosahedron — 30 edges coloured by height zone (6-band gradient)
 std::vector<Line3D> buildIcosahedron(float cx, float cy, float radius = 1.8f);
-std::vector<Line3D> buildOctahedron (float cx, float cy, float radius = 1.8f);
+
+// UFO — lens hull + rim glow rings + landing legs + tractor beam
+std::vector<Line3D> buildUFO        (float cx, float cy);
 
 // ── Wireframe renderer ────────────────────────────────────────────────────────
 void drawVirtualObject(cv::Mat& frame,
