@@ -18,6 +18,7 @@ add_executable(ar_project
     task5.cpp
     task6.cpp
     task7.cpp
+    task8.cpp
 )
 
 target_link_libraries(ar_project

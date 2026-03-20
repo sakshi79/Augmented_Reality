@@ -15,6 +15,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/ar_project.dir/task6.cpp.o.d"
   "CMakeFiles/ar_project.dir/task7.cpp.o"
   "CMakeFiles/ar_project.dir/task7.cpp.o.d"
+  "CMakeFiles/ar_project.dir/task8.cpp.o"
+  "CMakeFiles/ar_project.dir/task8.cpp.o.d"
   "ar_project"
   "ar_project.pdb"
 )

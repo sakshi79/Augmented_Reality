@@ -16,6 +16,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/media/saks/disk8TB/opencv_projects/files/task5.cpp" "CMakeFiles/ar_project.dir/task5.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task5.cpp.o.d"
   "/media/saks/disk8TB/opencv_projects/files/task6.cpp" "CMakeFiles/ar_project.dir/task6.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task6.cpp.o.d"
   "/media/saks/disk8TB/opencv_projects/files/task7.cpp" "CMakeFiles/ar_project.dir/task7.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task7.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/files/task8.cpp" "CMakeFiles/ar_project.dir/task8.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task8.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

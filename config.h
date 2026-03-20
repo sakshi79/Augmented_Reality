@@ -19,7 +19,13 @@ const cv::TermCriteria SUBPIX_CRITERIA(
 
 // ── Shared helpers ────────────────────────────────────────────────────────────
 
-// Open a VideoCapture from argv[2] (numeric index or filename), or default to 0.
+/**
+ * Open a video source from the command line.
+ * argv[2] (if present) is interpreted as:
+ *   - a numeric string  → webcam index
+ *   - a filename        → video file or image (treated as 1-frame video)
+ * Falls back to webcam 0 if not provided.
+ */
 inline cv::VideoCapture openVideoSource(int argc, char* argv[])
 {
     cv::VideoCapture cap;
@@ -27,13 +33,42 @@ inline cv::VideoCapture openVideoSource(int argc, char* argv[])
         std::string arg(argv[2]);
         bool isNum = !arg.empty() &&
                      std::all_of(arg.begin(), arg.end(), ::isdigit);
-        cap.open(isNum ? std::stoi(arg) : 0);
-        if (!isNum) cap.open(arg);          // re-open as filename if not numeric
-        if (isNum)  cap.open(std::stoi(arg));
+        if (isNum)
+            cap.open(std::stoi(arg));   // webcam index
+        else
+            cap.open(arg);              // video file / image sequence
     } else {
-        cap.open(0);
+        cap.open(0);                    // default webcam
     }
     return cap;
+}
+
+/**
+ * Returns true if argv[2] looks like an image file path
+ * (.png / .jpg / .jpeg / .bmp / .tif / .tiff / .webp).
+ */
+inline bool argIsImageFile(int argc, char* argv[])
+{
+    if (argc <= 2) return false;
+    std::string a(argv[2]);
+    // lowercase extension check
+    auto ext = a.substr(a.find_last_of('.') + 1);
+    for (auto& c : ext) c = static_cast<char>(std::tolower(c));
+    return ext=="png"||ext=="jpg"||ext=="jpeg"||
+           ext=="bmp"||ext=="tif"||ext=="tiff"||ext=="webp";
+}
+
+/**
+ * Returns true if argv[2] looks like a video file path
+ * (.mp4 / .avi / .mov / .mkv / .wmv).
+ */
+inline bool argIsVideoFile(int argc, char* argv[])
+{
+    if (argc <= 2) return false;
+    std::string a(argv[2]);
+    auto ext = a.substr(a.find_last_of('.') + 1);
+    for (auto& c : ext) c = static_cast<char>(std::tolower(c));
+    return ext=="mp4"||ext=="avi"||ext=="mov"||ext=="mkv"||ext=="wmv";
 }
 
 // Draw a dark status bar at the bottom of a frame.

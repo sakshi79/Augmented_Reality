@@ -321,6 +321,30 @@ task7.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ar_project.dir/build.make CMakeFiles/ar_project.dir/task7.cpp.s
 .PHONY : task7.cpp.s
 
+task8.o: task8.cpp.o
+.PHONY : task8.o
+
+# target to build an object file
+task8.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ar_project.dir/build.make CMakeFiles/ar_project.dir/task8.cpp.o
+.PHONY : task8.cpp.o
+
+task8.i: task8.cpp.i
+.PHONY : task8.i
+
+# target to preprocess a source file
+task8.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ar_project.dir/build.make CMakeFiles/ar_project.dir/task8.cpp.i
+.PHONY : task8.cpp.i
+
+task8.s: task8.cpp.s
+.PHONY : task8.s
+
+# target to generate assembly for a file
+task8.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ar_project.dir/build.make CMakeFiles/ar_project.dir/task8.cpp.s
+.PHONY : task8.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -354,6 +378,9 @@ help:
 	@echo "... task7.o"
 	@echo "... task7.i"
 	@echo "... task7.s"
+	@echo "... task8.o"
+	@echo "... task8.i"
+	@echo "... task8.s"
 .PHONY : help
 
 

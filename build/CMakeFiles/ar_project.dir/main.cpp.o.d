@@ -372,4 +372,5 @@ CMakeFiles/ar_project.dir/main.cpp.o: \
  /media/saks/disk8TB/opencv_projects/files/task4.h \
  /media/saks/disk8TB/opencv_projects/files/task5.h \
  /media/saks/disk8TB/opencv_projects/files/task6.h \
- /media/saks/disk8TB/opencv_projects/files/task7.h
+ /media/saks/disk8TB/opencv_projects/files/task7.h \
+ /media/saks/disk8TB/opencv_projects/files/task8.h

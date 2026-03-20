@@ -1,7 +1,7 @@
 /**
  * Camera Calibration & Augmented Reality
  * =======================================
- * Single entry point for all seven tasks + one GL extension.
+ * Single entry point for all eight tasks.
  *
  * Usage:
  *   ./ar_project <task> [camera_index | video_file]
@@ -12,7 +12,8 @@
  *   task 4  –  Calculate current camera position (read calib, solvePnP, print R/T)
  *   task 5  –  Project outside board corners onto image (reprojection check)
  *   task 6  –  Render virtual rocket object anchored to the board
- *   task 7  –  Detect Harris corner features in live video (with trackbars)
+ *   task 7  –  Detect Harris corner features in live video (with buttons)
+ *   task 8  –  AR on static images or pre-captured video sequences
  *
  * Examples:
  *   ./ar_project 1              # Task 1, default webcam
@@ -37,6 +38,7 @@
 #include "task5.h"
 #include "task6.h"
 #include "task7.h"
+#include "task8.h"
 
 #include <iostream>
 #include <string>
@@ -53,7 +55,8 @@ static void printUsage(const char* prog)
         << "  4  Camera position (solvePnP, print R/T)  [needs calibration.yml]\n"
         << "  5  Project outside corners                [needs calibration.yml]\n"
         << "  6  Virtual shapes — wireframe + shaded  [needs calibration.yml]\n"
-        << "  7  Harris corner feature detection (live buttons)\n\n";
+        << "  7  Harris corner feature detection (live buttons)\n"
+        << "  8  Custom target AR (ORB matching, any flat object) [needs calibration.yml]\n\n";
 }
 
 int main(int argc, char* argv[])
@@ -69,6 +72,7 @@ int main(int argc, char* argv[])
     else if (t == "5") runTask5(argc, argv);
     else if (t == "6") runTask6(argc, argv);
     else if (t == "7") runTask7(argc, argv);
+    else if (t == "8") runTask8(argc, argv);
     else {
         std::cerr << "[ERROR] Unknown task: " << t << "\n";
         printUsage(argv[0]);
