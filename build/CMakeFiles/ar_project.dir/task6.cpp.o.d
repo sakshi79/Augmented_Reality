@@ -1,7 +1,7 @@
 CMakeFiles/ar_project.dir/task6.cpp.o: \
- /media/saks/disk8TB/opencv_projects/files/task6.cpp \
+ /media/saks/disk8TB/opencv_projects/AR_project/task6.cpp \
  /usr/include/stdc-predef.h \
- /media/saks/disk8TB/opencv_projects/files/task6.h \
+ /media/saks/disk8TB/opencv_projects/AR_project/task6.h \
  /usr/include/opencv4/opencv2/opencv.hpp \
  /usr/include/opencv4/opencv2/opencv_modules.hpp \
  /usr/include/opencv4/opencv2/core.hpp \
@@ -367,8 +367,9 @@ CMakeFiles/ar_project.dir/task6.cpp.o: \
  /usr/include/opencv4/opencv2/viz/widgets.hpp \
  /usr/include/opencv4/opencv2/viz/viz3d.hpp \
  /usr/include/opencv4/opencv2/viz/vizcore.hpp \
- /media/saks/disk8TB/opencv_projects/files/task1.h \
- /media/saks/disk8TB/opencv_projects/files/task3.h \
- /media/saks/disk8TB/opencv_projects/files/config.h /usr/include/GL/gl.h \
- /usr/include/GL/glext.h /usr/include/KHR/khrplatform.h \
- /usr/include/GL/glu.h /usr/include/GLFW/glfw3.h
+ /media/saks/disk8TB/opencv_projects/AR_project/task1.h \
+ /media/saks/disk8TB/opencv_projects/AR_project/task3.h \
+ /media/saks/disk8TB/opencv_projects/AR_project/config.h \
+ /usr/include/GL/gl.h /usr/include/GL/glext.h \
+ /usr/include/KHR/khrplatform.h /usr/include/GL/glu.h \
+ /usr/include/GLFW/glfw3.h

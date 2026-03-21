@@ -8,15 +8,15 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/media/saks/disk8TB/opencv_projects/files/main.cpp" "CMakeFiles/ar_project.dir/main.cpp.o" "gcc" "CMakeFiles/ar_project.dir/main.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task1.cpp" "CMakeFiles/ar_project.dir/task1.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task1.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task2.cpp" "CMakeFiles/ar_project.dir/task2.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task2.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task3.cpp" "CMakeFiles/ar_project.dir/task3.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task3.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task4.cpp" "CMakeFiles/ar_project.dir/task4.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task4.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task5.cpp" "CMakeFiles/ar_project.dir/task5.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task5.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task6.cpp" "CMakeFiles/ar_project.dir/task6.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task6.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task7.cpp" "CMakeFiles/ar_project.dir/task7.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task7.cpp.o.d"
-  "/media/saks/disk8TB/opencv_projects/files/task8.cpp" "CMakeFiles/ar_project.dir/task8.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task8.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/main.cpp" "CMakeFiles/ar_project.dir/main.cpp.o" "gcc" "CMakeFiles/ar_project.dir/main.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task1.cpp" "CMakeFiles/ar_project.dir/task1.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task1.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task2.cpp" "CMakeFiles/ar_project.dir/task2.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task2.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task3.cpp" "CMakeFiles/ar_project.dir/task3.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task3.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task4.cpp" "CMakeFiles/ar_project.dir/task4.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task4.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task5.cpp" "CMakeFiles/ar_project.dir/task5.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task5.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task6.cpp" "CMakeFiles/ar_project.dir/task6.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task6.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task7.cpp" "CMakeFiles/ar_project.dir/task7.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task7.cpp.o.d"
+  "/media/saks/disk8TB/opencv_projects/AR_project/task8.cpp" "CMakeFiles/ar_project.dir/task8.cpp.o" "gcc" "CMakeFiles/ar_project.dir/task8.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

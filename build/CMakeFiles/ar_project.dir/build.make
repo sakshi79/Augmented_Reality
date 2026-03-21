@@ -53,10 +53,10 @@ RM = /opt/cmake-3.28.3-linux-x86_64/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/saks/disk8TB/opencv_projects/files
+CMAKE_SOURCE_DIR = /media/saks/disk8TB/opencv_projects/AR_project
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/saks/disk8TB/opencv_projects/files/build
+CMAKE_BINARY_DIR = /media/saks/disk8TB/opencv_projects/AR_project/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/ar_project.dir/depend.make
@@ -70,130 +70,130 @@ include CMakeFiles/ar_project.dir/progress.make
 include CMakeFiles/ar_project.dir/flags.make
 
 CMakeFiles/ar_project.dir/main.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/main.cpp.o: /media/saks/disk8TB/opencv_projects/files/main.cpp
+CMakeFiles/ar_project.dir/main.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/main.cpp
 CMakeFiles/ar_project.dir/main.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ar_project.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/main.cpp.o -MF CMakeFiles/ar_project.dir/main.cpp.o.d -o CMakeFiles/ar_project.dir/main.cpp.o -c /media/saks/disk8TB/opencv_projects/files/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ar_project.dir/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/main.cpp.o -MF CMakeFiles/ar_project.dir/main.cpp.o.d -o CMakeFiles/ar_project.dir/main.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/main.cpp
 
 CMakeFiles/ar_project.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/main.cpp > CMakeFiles/ar_project.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/main.cpp > CMakeFiles/ar_project.dir/main.cpp.i
 
 CMakeFiles/ar_project.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/main.cpp -o CMakeFiles/ar_project.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/main.cpp -o CMakeFiles/ar_project.dir/main.cpp.s
 
 CMakeFiles/ar_project.dir/task1.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task1.cpp.o: /media/saks/disk8TB/opencv_projects/files/task1.cpp
+CMakeFiles/ar_project.dir/task1.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task1.cpp
 CMakeFiles/ar_project.dir/task1.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/ar_project.dir/task1.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task1.cpp.o -MF CMakeFiles/ar_project.dir/task1.cpp.o.d -o CMakeFiles/ar_project.dir/task1.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task1.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/ar_project.dir/task1.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task1.cpp.o -MF CMakeFiles/ar_project.dir/task1.cpp.o.d -o CMakeFiles/ar_project.dir/task1.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task1.cpp
 
 CMakeFiles/ar_project.dir/task1.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task1.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task1.cpp > CMakeFiles/ar_project.dir/task1.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task1.cpp > CMakeFiles/ar_project.dir/task1.cpp.i
 
 CMakeFiles/ar_project.dir/task1.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task1.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task1.cpp -o CMakeFiles/ar_project.dir/task1.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task1.cpp -o CMakeFiles/ar_project.dir/task1.cpp.s
 
 CMakeFiles/ar_project.dir/task2.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task2.cpp.o: /media/saks/disk8TB/opencv_projects/files/task2.cpp
+CMakeFiles/ar_project.dir/task2.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task2.cpp
 CMakeFiles/ar_project.dir/task2.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/ar_project.dir/task2.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task2.cpp.o -MF CMakeFiles/ar_project.dir/task2.cpp.o.d -o CMakeFiles/ar_project.dir/task2.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task2.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/ar_project.dir/task2.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task2.cpp.o -MF CMakeFiles/ar_project.dir/task2.cpp.o.d -o CMakeFiles/ar_project.dir/task2.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task2.cpp
 
 CMakeFiles/ar_project.dir/task2.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task2.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task2.cpp > CMakeFiles/ar_project.dir/task2.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task2.cpp > CMakeFiles/ar_project.dir/task2.cpp.i
 
 CMakeFiles/ar_project.dir/task2.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task2.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task2.cpp -o CMakeFiles/ar_project.dir/task2.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task2.cpp -o CMakeFiles/ar_project.dir/task2.cpp.s
 
 CMakeFiles/ar_project.dir/task3.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task3.cpp.o: /media/saks/disk8TB/opencv_projects/files/task3.cpp
+CMakeFiles/ar_project.dir/task3.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task3.cpp
 CMakeFiles/ar_project.dir/task3.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/ar_project.dir/task3.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task3.cpp.o -MF CMakeFiles/ar_project.dir/task3.cpp.o.d -o CMakeFiles/ar_project.dir/task3.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task3.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/ar_project.dir/task3.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task3.cpp.o -MF CMakeFiles/ar_project.dir/task3.cpp.o.d -o CMakeFiles/ar_project.dir/task3.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task3.cpp
 
 CMakeFiles/ar_project.dir/task3.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task3.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task3.cpp > CMakeFiles/ar_project.dir/task3.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task3.cpp > CMakeFiles/ar_project.dir/task3.cpp.i
 
 CMakeFiles/ar_project.dir/task3.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task3.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task3.cpp -o CMakeFiles/ar_project.dir/task3.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task3.cpp -o CMakeFiles/ar_project.dir/task3.cpp.s
 
 CMakeFiles/ar_project.dir/task4.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task4.cpp.o: /media/saks/disk8TB/opencv_projects/files/task4.cpp
+CMakeFiles/ar_project.dir/task4.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task4.cpp
 CMakeFiles/ar_project.dir/task4.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/ar_project.dir/task4.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task4.cpp.o -MF CMakeFiles/ar_project.dir/task4.cpp.o.d -o CMakeFiles/ar_project.dir/task4.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task4.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/ar_project.dir/task4.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task4.cpp.o -MF CMakeFiles/ar_project.dir/task4.cpp.o.d -o CMakeFiles/ar_project.dir/task4.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task4.cpp
 
 CMakeFiles/ar_project.dir/task4.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task4.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task4.cpp > CMakeFiles/ar_project.dir/task4.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task4.cpp > CMakeFiles/ar_project.dir/task4.cpp.i
 
 CMakeFiles/ar_project.dir/task4.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task4.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task4.cpp -o CMakeFiles/ar_project.dir/task4.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task4.cpp -o CMakeFiles/ar_project.dir/task4.cpp.s
 
 CMakeFiles/ar_project.dir/task5.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task5.cpp.o: /media/saks/disk8TB/opencv_projects/files/task5.cpp
+CMakeFiles/ar_project.dir/task5.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task5.cpp
 CMakeFiles/ar_project.dir/task5.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/ar_project.dir/task5.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task5.cpp.o -MF CMakeFiles/ar_project.dir/task5.cpp.o.d -o CMakeFiles/ar_project.dir/task5.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task5.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/ar_project.dir/task5.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task5.cpp.o -MF CMakeFiles/ar_project.dir/task5.cpp.o.d -o CMakeFiles/ar_project.dir/task5.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task5.cpp
 
 CMakeFiles/ar_project.dir/task5.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task5.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task5.cpp > CMakeFiles/ar_project.dir/task5.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task5.cpp > CMakeFiles/ar_project.dir/task5.cpp.i
 
 CMakeFiles/ar_project.dir/task5.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task5.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task5.cpp -o CMakeFiles/ar_project.dir/task5.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task5.cpp -o CMakeFiles/ar_project.dir/task5.cpp.s
 
 CMakeFiles/ar_project.dir/task6.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task6.cpp.o: /media/saks/disk8TB/opencv_projects/files/task6.cpp
+CMakeFiles/ar_project.dir/task6.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task6.cpp
 CMakeFiles/ar_project.dir/task6.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/ar_project.dir/task6.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task6.cpp.o -MF CMakeFiles/ar_project.dir/task6.cpp.o.d -o CMakeFiles/ar_project.dir/task6.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task6.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/ar_project.dir/task6.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task6.cpp.o -MF CMakeFiles/ar_project.dir/task6.cpp.o.d -o CMakeFiles/ar_project.dir/task6.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task6.cpp
 
 CMakeFiles/ar_project.dir/task6.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task6.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task6.cpp > CMakeFiles/ar_project.dir/task6.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task6.cpp > CMakeFiles/ar_project.dir/task6.cpp.i
 
 CMakeFiles/ar_project.dir/task6.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task6.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task6.cpp -o CMakeFiles/ar_project.dir/task6.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task6.cpp -o CMakeFiles/ar_project.dir/task6.cpp.s
 
 CMakeFiles/ar_project.dir/task7.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task7.cpp.o: /media/saks/disk8TB/opencv_projects/files/task7.cpp
+CMakeFiles/ar_project.dir/task7.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task7.cpp
 CMakeFiles/ar_project.dir/task7.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/ar_project.dir/task7.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task7.cpp.o -MF CMakeFiles/ar_project.dir/task7.cpp.o.d -o CMakeFiles/ar_project.dir/task7.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task7.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/ar_project.dir/task7.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task7.cpp.o -MF CMakeFiles/ar_project.dir/task7.cpp.o.d -o CMakeFiles/ar_project.dir/task7.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task7.cpp
 
 CMakeFiles/ar_project.dir/task7.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task7.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task7.cpp > CMakeFiles/ar_project.dir/task7.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task7.cpp > CMakeFiles/ar_project.dir/task7.cpp.i
 
 CMakeFiles/ar_project.dir/task7.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task7.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task7.cpp -o CMakeFiles/ar_project.dir/task7.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task7.cpp -o CMakeFiles/ar_project.dir/task7.cpp.s
 
 CMakeFiles/ar_project.dir/task8.cpp.o: CMakeFiles/ar_project.dir/flags.make
-CMakeFiles/ar_project.dir/task8.cpp.o: /media/saks/disk8TB/opencv_projects/files/task8.cpp
+CMakeFiles/ar_project.dir/task8.cpp.o: /media/saks/disk8TB/opencv_projects/AR_project/task8.cpp
 CMakeFiles/ar_project.dir/task8.cpp.o: CMakeFiles/ar_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/ar_project.dir/task8.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task8.cpp.o -MF CMakeFiles/ar_project.dir/task8.cpp.o.d -o CMakeFiles/ar_project.dir/task8.cpp.o -c /media/saks/disk8TB/opencv_projects/files/task8.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/ar_project.dir/task8.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ar_project.dir/task8.cpp.o -MF CMakeFiles/ar_project.dir/task8.cpp.o.d -o CMakeFiles/ar_project.dir/task8.cpp.o -c /media/saks/disk8TB/opencv_projects/AR_project/task8.cpp
 
 CMakeFiles/ar_project.dir/task8.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ar_project.dir/task8.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/files/task8.cpp > CMakeFiles/ar_project.dir/task8.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/saks/disk8TB/opencv_projects/AR_project/task8.cpp > CMakeFiles/ar_project.dir/task8.cpp.i
 
 CMakeFiles/ar_project.dir/task8.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ar_project.dir/task8.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/files/task8.cpp -o CMakeFiles/ar_project.dir/task8.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/saks/disk8TB/opencv_projects/AR_project/task8.cpp -o CMakeFiles/ar_project.dir/task8.cpp.s
 
 # Object files for target ar_project
 ar_project_OBJECTS = \
@@ -273,7 +273,7 @@ ar_project: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.2.0
 ar_project: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.2.0
 ar_project: /usr/lib/x86_64-linux-gnu/libGL.so
 ar_project: CMakeFiles/ar_project.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/saks/disk8TB/opencv_projects/files/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable ar_project"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable ar_project"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ar_project.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -285,6 +285,6 @@ CMakeFiles/ar_project.dir/clean:
 .PHONY : CMakeFiles/ar_project.dir/clean
 
 CMakeFiles/ar_project.dir/depend:
-	cd /media/saks/disk8TB/opencv_projects/files/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/saks/disk8TB/opencv_projects/files /media/saks/disk8TB/opencv_projects/files /media/saks/disk8TB/opencv_projects/files/build /media/saks/disk8TB/opencv_projects/files/build /media/saks/disk8TB/opencv_projects/files/build/CMakeFiles/ar_project.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /media/saks/disk8TB/opencv_projects/AR_project/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/saks/disk8TB/opencv_projects/AR_project /media/saks/disk8TB/opencv_projects/AR_project /media/saks/disk8TB/opencv_projects/AR_project/build /media/saks/disk8TB/opencv_projects/AR_project/build /media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles/ar_project.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/ar_project.dir/depend
 

@@ -1,4 +1,4 @@
-# Install script for directory: /media/saks/disk8TB/opencv_projects/files
+# Install script for directory: /media/saks/disk8TB/opencv_projects/AR_project
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/media/saks/disk8TB/opencv_projects/files/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/media/saks/disk8TB/opencv_projects/AR_project/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

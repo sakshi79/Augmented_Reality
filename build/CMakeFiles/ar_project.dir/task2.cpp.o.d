@@ -1,7 +1,7 @@
 CMakeFiles/ar_project.dir/task2.cpp.o: \
- /media/saks/disk8TB/opencv_projects/files/task2.cpp \
+ /media/saks/disk8TB/opencv_projects/AR_project/task2.cpp \
  /usr/include/stdc-predef.h \
- /media/saks/disk8TB/opencv_projects/files/task2.h \
+ /media/saks/disk8TB/opencv_projects/AR_project/task2.h \
  /usr/include/opencv4/opencv2/opencv.hpp \
  /usr/include/opencv4/opencv2/opencv_modules.hpp \
  /usr/include/opencv4/opencv2/core.hpp \
@@ -367,5 +367,5 @@ CMakeFiles/ar_project.dir/task2.cpp.o: \
  /usr/include/opencv4/opencv2/viz/widgets.hpp \
  /usr/include/opencv4/opencv2/viz/viz3d.hpp \
  /usr/include/opencv4/opencv2/viz/vizcore.hpp \
- /media/saks/disk8TB/opencv_projects/files/task1.h \
- /media/saks/disk8TB/opencv_projects/files/config.h
+ /media/saks/disk8TB/opencv_projects/AR_project/task1.h \
+ /media/saks/disk8TB/opencv_projects/AR_project/config.h

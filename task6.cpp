@@ -33,23 +33,23 @@ static void pushLine(std::vector<Line3D>& L,
 //  A leaning lattice tower: wide square base tapering to a spire.
 //  The "lean" is introduced by offsetting the top apex in X and Y.
 // ─────────────────────────────────────────────────────────────────────────────
-std::vector<Line3D> buildEiffelTower(float cx, float cy)
+std::vector<Line3D> buildEiffelTower(float cx, float cy, float scale)
 {
     // Z convention: z = 0  → on the board, negative = above camera
-    const float zBase   = -0.05f;
-    const float zFloor1 = -1.0f;
-    const float zFloor2 = -1.9f;
-    const float zFloor3 = -2.7f;
-    const float zSpire  = -3.6f;
+    const float zBase   = scale * -0.05f;
+    const float zFloor1 = scale * -1.0f;
+    const float zFloor2 = scale * -1.9f;
+    const float zFloor3 = scale * -2.7f;
+    const float zSpire  = scale * -3.6f;
 
     // Lean: the apex drifts slightly in X and Y for a non-symmetric look
     const float leanX = 0.25f, leanY = 0.15f;
 
     // Foot width at each tier (half-extents)
-    const float w0 = 1.20f;   // base
-    const float w1 = 0.68f;   // 1st floor
-    const float w2 = 0.34f;   // 2nd floor
-    const float w3 = 0.14f;   // 3rd floor / top platform
+    const float w0 = scale * 1.20f;   // base
+    const float w1 = scale * 0.68f;   // 1st floor
+    const float w2 = scale * 0.34f;   // 2nd floor
+    const float w3 = scale * 0.14f;   // 3rd floor / top platform
 
     // Helper: 4 corners of a square tier at (cx+dx, cy+dy, z) with half-width w
     auto tier = [&](float dx, float dy, float z, float w) {
@@ -122,7 +122,7 @@ std::vector<Line3D> buildEiffelTower(float cx, float cy)
     // ── Spire: floor 3 → apex ────────────────────────────────────────────────
     for (int i = 0; i < 4; ++i) pushLine(L, t3[i], apex, cTop, 2);
     // small antenna cap
-    cv::Point3f antennaTop{apex.x, apex.y, apex.z - 0.8f};
+    cv::Point3f antennaTop{apex.x, apex.y, apex.z - scale * 0.8f};
     pushLine(L, apex, antennaTop, cSpire, 2);
 
     // ── Diagonal bracing bands between rings ─────────────────────────────────
@@ -281,12 +281,12 @@ std::vector<Line3D> buildIcosahedron(float cx, float cy, float radius)
 //  Shape 4 (was Octahedron) — UFO / FLYING SAUCER
 //  Lens-shaped hull + rotating rim rings + landing legs + cockpit dome.
 // ─────────────────────────────────────────────────────────────────────────────
-std::vector<Line3D> buildUFO(float cx, float cy)
+std::vector<Line3D> buildUFO(float cx, float cy, float scale)
 {
-    const float zCenter = -1.6f;
-    const float hullR   = 1.6f;   // equatorial radius of hull
-    const float hullH   = 0.55f;  // half-height of hull (top & bottom)
-    const int   hullSeg = 20;     // segments around hull
+    const float zCenter = scale * -1.6f;
+    const float hullR   = scale * 1.6f;   // equatorial radius of hull
+    const float hullH   = scale * 0.55f;  // half-height of hull (top & bottom)
+    const int   hullSeg = scale * 20;     // segments around hull
 
     std::vector<Line3D> L;
 
@@ -357,7 +357,7 @@ std::vector<Line3D> buildUFO(float cx, float cy)
 
     // ── Landing legs — coral-red matching shaded legs ─────────────────────────
     const int legCount = 3;
-    const float legLen = 0.80f;
+    const float legLen = scale * 0.80f;
     cv::Scalar cLeg(50, 50, 240);     // BGR: coral-red
     cv::Scalar cPad(40, 80, 255);     // slightly brighter red for pad
     for (int i = 0; i < legCount; ++i) {
@@ -378,8 +378,8 @@ std::vector<Line3D> buildUFO(float cx, float cy)
     }
 
     // ── Tractor beam (downward cone of dashed lines) ──────────────────────────
-    const float beamZ = botZ + 1.4f;
-    const float beamR = 0.55f;
+    const float beamZ = botZ + scale * 1.4f;
+    const float beamR = scale * 0.55f;
     const int   beamRays = 8;
     cv::Scalar cBeam(255, 255, 120);  // BGR: bright cyan-white beam
     cv::Point3f beamSrc{cx, cy, botZ + 0.1f};

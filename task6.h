@@ -37,7 +37,7 @@ enum class Shape { CUBE = 0, SPHERE, ICOSAHEDRON, OCTAHEDRON };
 
 // ── Wireframe geometry builders ───────────────────────────────────────────────
 // Eiffel Tower — leaning lattice frame with tiered cross-bracing
-std::vector<Line3D> buildEiffelTower(float cx, float cy);
+std::vector<Line3D> buildEiffelTower(float cx, float cy, float scale = 1.0f);
 
 // DNA Double Helix — two counter-phase helices connected by rungs
 std::vector<Line3D> buildDNA        (float cx, float cy);
@@ -46,7 +46,7 @@ std::vector<Line3D> buildDNA        (float cx, float cy);
 std::vector<Line3D> buildIcosahedron(float cx, float cy, float radius = 1.8f);
 
 // UFO — lens hull + rim glow rings + landing legs + tractor beam
-std::vector<Line3D> buildUFO        (float cx, float cy);
+std::vector<Line3D> buildUFO        (float cx, float cy, float scale = 1.0f);
 
 // ── Wireframe renderer ────────────────────────────────────────────────────────
 void drawVirtualObject(cv::Mat& frame,

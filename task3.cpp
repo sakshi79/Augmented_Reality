@@ -165,17 +165,32 @@ double calibrateFromImages(int argc, char* argv[],
         objectPoints.push_back(std::move(pts));
     }
 
-    // ── Initial estimate of camera matrix (before calibration) ──────────────
-    // OpenCV's initial guess: fx=fy≈max(width,height), cx=width/2, cy=height/2
+    // ── BEFORE: initial estimates ─────────────────────────────────────────────
+    // OpenCV's canonical guess: fx=fy=max(W,H), cx=W/2, cy=H/2, distortion=0
     cv::Mat initMatrix = cv::Mat::eye(3, 3, CV_64F);
     initMatrix.at<double>(0,0) = std::max(imageSize.width, imageSize.height);  // fx
     initMatrix.at<double>(1,1) = std::max(imageSize.width, imageSize.height);  // fy
-    initMatrix.at<double>(0,2) = imageSize.width  / 2.0;                       // cx
-    initMatrix.at<double>(1,2) = imageSize.height / 2.0;                       // cy
+    initMatrix.at<double>(0,2) = imageSize.width  / 2.0;                       // cx (u0)
+    initMatrix.at<double>(1,2) = imageSize.height / 2.0;                       // cy (v0)
 
-    std::cout << "\n[Task3] ── Initial Camera Matrix Estimate ───────────\n"
-              << "  (fx=fy=max(W,H), cx=W/2, cy=H/2)\n"
-              << initMatrix << "\n";
+    cv::Mat initDist = cv::Mat::zeros(1, 5, CV_64F);   // [k1 k2 p1 p2 k3] = all 0
+
+    std::cout << "\n[Task3] ══════════════════════════════════════════════\n"
+              << "[Task3]  BEFORE CALIBRATION  (initial estimates)\n"
+              << "[Task3] ══════════════════════════════════════════════\n"
+              << "  Image size  : " << imageSize.width << " x " << imageSize.height << "\n"
+              << "  Camera matrix K (initial):\n"
+              << "    fx = " << initMatrix.at<double>(0,0)
+              << "  fy = "   << initMatrix.at<double>(1,1)
+              << "  (fx == fy by assumption)\n"
+              << "    u0 = " << initMatrix.at<double>(0,2)
+              << "  (= W/2 = " << imageSize.width  / 2.0 << ")\n"
+              << "    v0 = " << initMatrix.at<double>(1,2)
+              << "  (= H/2 = " << imageSize.height / 2.0 << ")\n"
+              << initMatrix << "\n"
+              << "  Distortion coefficients [k1  k2  p1  p2  k3] (initial):\n"
+              << "  " << initDist << "  (all zeros — no prior estimate)\n"
+              << "[Task3] ══════════════════════════════════════════════\n\n";
 
     // ── Run calibration ───────────────────────────────────────────────────────
     std::vector<cv::Mat> rvecs, tvecs;
@@ -183,25 +198,45 @@ double calibrateFromImages(int argc, char* argv[],
                                      cameraMatrix, distCoeffs,
                                      rvecs, tvecs);
 
-    // ── Print results ─────────────────────────────────────────────────────────
+    // ── AFTER: calibrated values ──────────────────────────────────────────────
     double fx = cameraMatrix.at<double>(0,0);
     double fy = cameraMatrix.at<double>(1,1);
-    double cx = cameraMatrix.at<double>(0,2);
-    double cy = cameraMatrix.at<double>(1,2);
+    double u0 = cameraMatrix.at<double>(0,2);
+    double v0 = cameraMatrix.at<double>(1,2);
 
-    std::cout << "[Task3] ── Calibration Results ──────────────────────\n"
+    double fxfyDiff   = std::abs(fx - fy);
+    double u0expected = imageSize.width  / 2.0;
+    double v0expected = imageSize.height / 2.0;
+
+    std::cout << "[Task3] ══════════════════════════════════════════════\n"
+              << "[Task3]  AFTER CALIBRATION  (calibrated results)\n"
+              << "[Task3] ══════════════════════════════════════════════\n"
               << "  Frames used              : " << corner_list.size() << "\n"
               << "  Image size               : " << imageSize.width << " x " << imageSize.height << "\n"
-              << "  RMS reprojection error   : " << rms << " px"
-              << (rms < 1.0 ? "  ✓ good" : (rms < 3.0 ? "  ~ acceptable" : "  ✗ high")) << "\n"
-              << "\n  Camera matrix (K) after calibration:\n"
-              << "    fx = " << fx << "  fy = " << fy
-              << (std::abs(fx-fy) < 1.0 ? "  (equal ✓)" : "  (differ — check board)") << "\n"
-              << "    cx = " << cx << "  (image center estimate: " << imageSize.width/2.0 << ")\n"
-              << "    cy = " << cy << "  (image center estimate: " << imageSize.height/2.0 << ")\n"
+              << "\n"
+              << "  Camera matrix K (calibrated):\n"
+              << "    fx = " << std::fixed << std::setprecision(4) << fx << "\n"
+              << "    fy = " << fy
+              << "   |fx−fy| = " << fxfyDiff
+              << (fxfyDiff < 2.0 ? "  ✓ (essentially equal)" : "  ✗ (differ — check board)") << "\n"
+              << "    u0 = " << u0
+              << "   (initial estimate W/2 = " << u0expected << ")"
+              << "   diff = " << std::abs(u0 - u0expected)
+              << (std::abs(u0 - u0expected) < imageSize.width * 0.05
+                  ? "  ✓" : "  ✗ far from center") << "\n"
+              << "    v0 = " << v0
+              << "   (initial estimate H/2 = " << v0expected << ")"
+              << "   diff = " << std::abs(v0 - v0expected)
+              << (std::abs(v0 - v0expected) < imageSize.height * 0.05
+                  ? "  ✓" : "  ✗ far from center") << "\n"
               << "\n" << cameraMatrix << "\n"
-              << "\n  Distortion coefficients [k1 k2 p1 p2 k3]:\n"
-              << "  " << distCoeffs << "\n";
+              << "\n  Distortion coefficients [k1  k2  p1  p2  k3] (calibrated):\n"
+              << "  " << distCoeffs << "\n"
+              << "\n  RMS reprojection error   : " << std::setprecision(6) << rms << " pixels"
+              << (rms < 1.0 ? "  ✓ excellent (< 1 px)"
+                 : (rms < 3.0 ? "  ~ acceptable (1–3 px, typical for phone/large sensor)"
+                              : "  ✗ high (> 3 px — consider recalibrating)")) << "\n"
+              << "[Task3] ══════════════════════════════════════════════\n\n";
 
     // ── Save per-image rvec/tvec alongside calibration images ─────────────────
     for (int i = 0; i < static_cast<int>(rvecs.size()); ++i) {

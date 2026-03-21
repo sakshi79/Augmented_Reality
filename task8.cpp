@@ -319,20 +319,20 @@ void runTask8(int argc, char* argv[])
 
     // ── Build virtual objects ─────────────────────────────────────────────────
     // Eiffel Tower — positioned on the left third of the target
-    float tcx = target.physW * 0.30f;
+    float tcx = target.physW * 0.50f;
     float tcy = -target.physH * 0.50f;
     std::vector<Line3D> tower = buildEiffelTower(tcx, tcy);
 
-    // UFO — hovering above the right third of the target
-    float ucx = target.physW * 0.75f;
+    // // UFO — hovering above the right third of the target
+    float ucx = target.physW * 0.50f;
     float ucy = -target.physH * 0.50f;
-    std::vector<Line3D> ufo = buildUFO(ucx, ucy);
+    std::vector<Line3D> ufo = buildUFO(ucx, ucy, 0.45f);
 
     std::cout << "\n=== Task 8: Custom Target AR ===\n"
               << "  Target  : " << target.name
               << " (" << target.refKps.size() << " keypoints)\n"
               << "  World   : " << target.physW << " x " << target.physH << " units\n"
-              << "  Objects : Eiffel Tower (left third) + UFO (right third)\n\n"
+              << "  Objects : UFO \n\n"
               << "  s    — save snapshot\n"
               << "  q/ESC — quit\n\n";
 
@@ -375,7 +375,7 @@ void runTask8(int argc, char* argv[])
 
         if (found) {
             drawTargetOverlay(display, trackedCorners, K, D, rvec, tvec);
-            drawVirtualObject(display, tower, K, D, rvec, tvec);
+            // drawVirtualObject(display, tower, K, D, rvec, tvec);
             drawVirtualObject(display, ufo,   K, D, rvec, tvec);
         }
 
