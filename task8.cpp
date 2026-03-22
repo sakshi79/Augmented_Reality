@@ -326,7 +326,7 @@ void runTask8(int argc, char* argv[])
     // // UFO — hovering above the right third of the target
     float ucx = target.physW * 0.50f;
     float ucy = -target.physH * 0.50f;
-    std::vector<Line3D> ufo = buildUFO(ucx, ucy, 0.45f);
+    std::vector<Line3D> ufo = buildUFO(ucx, ucy, 0.25f);
 
     std::cout << "\n=== Task 8: Custom Target AR ===\n"
               << "  Target  : " << target.name
