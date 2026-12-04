@@ -5,8 +5,8 @@ A real-time AR pipeline built with OpenCV. One binary, eight tasks — detect a 
 Built as a project for CS 5330 (Pattern Recognition and Computer Vision) at Northeastern University.
 
 <p align="center">
-  <img src="assets/ar_shaded_helix.png" width="49%" alt="OpenGL-shaded DNA helix anchored to the checkerboard">
-  <img src="assets/ar_custom_target.png" width="49%" alt="UFO wireframe tracked on a teabag with ORB features">
+  <img src="assets/task6_snapshot_2.png" width="49%" alt="OpenGL-shaded DNA helix anchored to the checkerboard">
+  <img src="assets/task8_board_1.png" width="49%" alt="UFO wireframe tracked on a gameboard with ORB features">
 </p>
 <p align="center"><sub>Left: OpenGL-shaded object on the calibrated board (Task 6). Right: markerless tracking with ORB + RANSAC homography (Task 8).</sub></p>
 
@@ -368,11 +368,11 @@ CLAHE(frame)     → ORB features → BFMatcher (Hamming)          │
 **Poor targets:** plain coloured walls, reflective/transparent surfaces, low-contrast objects.
 
 Two sample reference images are included: `board.png` and `teabag.png`.
-
+<!-- 
 <p align="center">
   <img src="assets/task8_board_1.png" width="70%" alt="UFO wireframe tracked on the board.png target with ORB features">
   <br><sub>Tracking the <code>board.png</code> target while it is tilted and partly occluded by the hand.</sub>
-</p>
+</p> -->
 
 **Validity checks applied before pose estimation**
 
