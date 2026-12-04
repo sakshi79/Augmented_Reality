@@ -1,3 +1,0 @@
-/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles/ar_project.dir
-/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles/edit_cache.dir
-/media/saks/disk8TB/opencv_projects/AR_project/build/CMakeFiles/rebuild_cache.dir
