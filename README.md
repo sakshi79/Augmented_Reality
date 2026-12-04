@@ -409,25 +409,13 @@ Two sample reference images are included: `board.png` and `teabag.png`.
 
 ---
 
-## Limitations
-
-- **Partial occlusion** — all 54 internal corners must be visible simultaneously; any occlusion causes detection to fail for that frame
-- **Oblique angles** — checkerboard detection degrades beyond roughly 70° from frontal
-- **Screen glare** — displaying the board on a phone/tablet can introduce glare that obscures parts of the pattern at certain angles
-- **Symmetry ambiguity** — the checkerboard is symmetric under 180° rotation, so corner ordering can flip; using an ArUco pattern avoids this
-- **Distance extremes** — board partially out of frame (too close) or too small in the image (too far) both prevent detection
-- **Calibration quality** — Tasks 4–6 and 8 depend on a good calibration; use diverse board poses and aim for an RMS error under 1 px
-- **Task 8 target texture** — targets with low contrast or repetitive texture produce insufficient ORB matches and tracking will fail
-- **Task 6 OpenGL dependency** — GLFW and OpenGL must be installed for shaded mode; the wireframe mode works without them
-
----
 
 ## Acknowledgements
 
 - [OpenCV](https://docs.opencv.org) documentation and camera calibration tutorial (checkerboard world-coordinate convention)
 - GLFW and OpenGL documentation (offscreen context and `glReadPixels` readback for shaded rendering)
 - D. G. Lowe, "Distinctive Image Features from Scale-Invariant Keypoints," *International Journal of Computer Vision*, 2004 (ratio test)
-- CS 5330 course materials, Northeastern University
+- CS 5330 by Prof. Bruce Maxwell course materials, Northeastern University
 
 ---
 
